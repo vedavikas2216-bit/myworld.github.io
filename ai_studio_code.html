@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold text-blue-400">YOUR NAME</h1>
+        <div class="space-x-6">
+            <a href="#work" class="hover:text-blue-400">Work</a>
+            <a href="#contact" class="hover:text-blue-400">Contact</a>
+        </div>
+    </nav>
+
+    <header class="py-20 text-center max-w-4xl mx-auto px-6">
+        <h2 class="text-5xl font-extrabold mb-4">Hi, I'm [Your Name].</h2>
+        <p class="text-xl text-gray-400">A [Your Profession] creating digital experiences.</p>
+    </header>
+
+    <section id="work" class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Project 1 -->
+        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-blue-500 transition">
+            <h3 class="text-xl font-bold mb-2">Project One</h3>
+            <p class="text-gray-400">A brief description of what you did and the results you achieved.</p>
+        </div>
+        <!-- Project 2 -->
+        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-blue-500 transition">
+            <h3 class="text-xl font-bold mb-2">Project Two</h3>
+            <p class="text-gray-400">A brief description of what you did and the results you achieved.</p>
+        </div>
+    </section>
+
+    <footer id="contact" class="text-center py-20 border-t border-gray-800">
+        <p class="text-gray-500 mb-4">Want to work together?</p>
+        <a href="mailto:your@email.com" class="bg-blue-600 px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition">Say Hello</a>
+    </footer>
+</body>
+</html>
